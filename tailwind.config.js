@@ -4,27 +4,28 @@ export default {
     "./index.html",
     "./src/**/*.{js,ts,jsx,tsx}",
   ],
+  darkMode: 'class', // Enable class-based dark mode
   theme: {
     extend: {
       colors: {
-        neon: {
-          cyan: '#00f0ff',
-          magenta: '#ff00ff',
-          purple: '#b000ff',
-          blue: '#0080ff',
-        },
-        border: '#1f2937', // gray-800
+        primary: 'var(--color-primary)',
+        secondary: 'var(--color-secondary)',
+        muted: 'var(--color-muted)',
+        border: 'var(--color-border)',
+        background: 'var(--color-background)',
+        surface: 'var(--color-surface)',
       },
       fontFamily: {
         sans: ['Inter', 'system-ui', 'sans-serif'],
       },
-      boxShadow: {
-        'neon-cyan': '0 0 20px rgba(0, 240, 255, 0.5)',
-        'neon-magenta': '0 0 20px rgba(255, 0, 255, 0.5)',
-        'neon-purple': '0 0 20px rgba(176, 0, 255, 0.5)',
+      animation: {
+        'fade-in-up': 'fadeInUp 0.8s ease-out forwards',
       },
-      backdropBlur: {
-        xs: '2px',
+      keyframes: {
+        fadeInUp: {
+          '0%': { opacity: '0', transform: 'translateY(20px)' },
+          '100%': { opacity: '1', transform: 'translateY(0)' },
+        },
       },
     },
   },

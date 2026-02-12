@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { HiMenu, HiX } from "react-icons/hi";
+import ThemeToggle from "./ThemeToggle";
 
 const navLinks = [
   { label: "Home", href: "#home" },
@@ -27,45 +28,51 @@ export default function Navbar() {
       transition={{ duration: 0.6, ease: "easeOut" }}
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         isScrolled
-          ? "glass-strong shadow-lg shadow-black/30 py-3"
+          ? "bg-white/90 dark:bg-black/90 backdrop-blur-md border-b border-gray-100 dark:border-gray-800 py-3"
           : "bg-transparent py-5"
       }`}
     >
       <div className="max-w-7xl mx-auto px-6 flex items-center justify-between">
         {/* Logo */}
-        <a href="#home" className="text-2xl font-bold tracking-tight">
-          <span className="gradient-text">YN</span>
-          <span className="text-gray-400 font-light">.dev</span>
+        <a href="#home" className="text-xl font-bold tracking-tight text-primary">
+          YN<span className="text-gray-400 dark:text-gray-600">.</span>
         </a>
 
         {/* Desktop nav */}
-        <div className="hidden md:flex items-center gap-8">
-          {navLinks.map((link) => (
-            <a
-              key={link.href}
-              href={link.href}
-              className="text-sm text-gray-400 hover:text-neon-cyan transition-colors duration-300 relative group"
-            >
-              {link.label}
-              <span className="absolute -bottom-1 left-0 w-0 h-[2px] bg-neon-cyan group-hover:w-full transition-all duration-300" />
-            </a>
-          ))}
+        <div className="hidden md:flex items-center gap-6">
+          <div className="flex items-center gap-6 border-r border-gray-200 dark:border-gray-800 pr-6 mr-2">
+            {navLinks.map((link) => (
+              <a
+                key={link.href}
+                href={link.href}
+                className="text-sm text-gray-500 hover:text-primary transition-colors duration-300 font-medium"
+              >
+                {link.label}
+              </a>
+            ))}
+          </div>
+          
+          <ThemeToggle />
+
           <a
             href="#contact"
-            className="text-sm px-5 py-2 rounded-full border border-neon-cyan/50 text-neon-cyan hover:bg-neon-cyan/10 hover:shadow-neon-cyan transition-all duration-300"
+            className="text-sm px-5 py-2 rounded-full border border-gray-200 dark:border-gray-800 text-primary hover:bg-primary hover:text-secondary hover:border-transparent transition-all duration-300"
           >
             Let's Talk
           </a>
         </div>
 
         {/* Mobile hamburger */}
-        <button
-          onClick={() => setMobileOpen(!mobileOpen)}
-          className="md:hidden text-gray-300 hover:text-neon-cyan transition-colors"
-          aria-label="Toggle menu"
-        >
-          {mobileOpen ? <HiX size={26} /> : <HiMenu size={26} />}
-        </button>
+        <div className="md:hidden flex items-center gap-4">
+          <ThemeToggle />
+          <button
+            onClick={() => setMobileOpen(!mobileOpen)}
+            className="text-primary hover:opacity-80 transition-opacity"
+            aria-label="Toggle menu"
+          >
+            {mobileOpen ? <HiX size={26} /> : <HiMenu size={26} />}
+          </button>
+        </div>
       </div>
 
       {/* Mobile menu */}
@@ -75,7 +82,7 @@ export default function Navbar() {
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
-            className="md:hidden glass-strong mt-2 mx-4 rounded-2xl overflow-hidden"
+            className="md:hidden bg-white dark:bg-black border-b border-gray-100 dark:border-gray-800 overflow-hidden"
           >
             <div className="flex flex-col p-6 gap-4">
               {navLinks.map((link) => (
@@ -83,7 +90,7 @@ export default function Navbar() {
                   key={link.href}
                   href={link.href}
                   onClick={() => setMobileOpen(false)}
-                  className="text-gray-300 hover:text-neon-cyan transition-colors py-2"
+                  className="text-gray-600 dark:text-gray-400 hover:text-primary transition-colors py-2 font-medium"
                 >
                   {link.label}
                 </a>
@@ -91,7 +98,7 @@ export default function Navbar() {
               <a
                 href="#contact"
                 onClick={() => setMobileOpen(false)}
-                className="text-center mt-2 px-5 py-2.5 rounded-full border border-neon-cyan/50 text-neon-cyan hover:bg-neon-cyan/10 transition-all duration-300"
+                className="text-center mt-2 px-5 py-2.5 rounded-full border border-gray-200 dark:border-gray-800 text-primary hover:bg-primary hover:text-secondary transition-all duration-300"
               >
                 Let's Talk
               </a>
