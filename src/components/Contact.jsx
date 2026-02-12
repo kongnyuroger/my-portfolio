@@ -4,15 +4,15 @@ import {
   SiGithub,
   SiLinkedin,
   SiX,
-  SiDribbble,
+  SiTiktok,
 } from "react-icons/si";
 import { HiMail, HiLocationMarker, HiPhone } from "react-icons/hi";
 
 const socialLinks = [
-  { label: "GitHub", icon: SiGithub, url: "https://github.com/yourusername" },
-  { label: "LinkedIn", icon: SiLinkedin, url: "https://linkedin.com/in/yourusername" },
-  { label: "X / Twitter", icon: SiX, url: "https://x.com/yourusername" },
-  { label: "Dribbble", icon: SiDribbble, url: "https://dribbble.com/yourusername" },
+  { label: "GitHub", icon: SiGithub, url: "https://github.com/kongnyuroger" },
+  { label: "LinkedIn", icon: SiLinkedin, url: "https://www.linkedin.com/in/kongnyu-roger-59b1a6322/" },
+  { label: "X / Twitter", icon: SiX, url: "https://x.com/KongnyuRoger" },
+  { label: "TikTok", icon: SiTiktok, url: "https://www.tiktok.com/@kongnyuroger" },
 ];
 
 export default function Contact() {
@@ -54,7 +54,7 @@ export default function Contact() {
             <div className="space-y-8 mb-12">
                <div>
                   <h4 className="text-xs font-bold uppercase tracking-wider text-primary mb-1">Email</h4>
-                  <a href="mailto:hello@yourdomain.com" className="text-muted hover:text-primary transition-colors">hello@yourdomain.com</a>
+                  <a href="mailto:kongnyuroger711@gmail.com" className="text-muted hover:text-primary transition-colors">kongnyuroger711@gmail.com</a>
                </div>
                <div>
                   <h4 className="text-xs font-bold uppercase tracking-wider text-primary mb-1">Socials</h4>

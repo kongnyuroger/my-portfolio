@@ -35,7 +35,7 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto px-6 flex items-center justify-between">
         {/* Logo */}
         <a href="#home" className="text-xl font-bold tracking-tight text-primary">
-          YN<span className="text-gray-400 dark:text-gray-600">.</span>
+          KN<span className="text-gray-400 dark:text-gray-600">.</span>
         </a>
 
         {/* Desktop nav */}
