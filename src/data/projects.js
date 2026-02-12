@@ -1,56 +1,29 @@
 export const projects = [
   {
     id: 1,
-    title: "E-Commerce Platform",
+    title: "FlameUP Movie Platform",
     description:
-      "Built a scalable e-commerce platform that handles 10k+ concurrent users. Solved complex inventory management and real-time pricing challenges with optimistic UI updates and WebSocket integration.",
-    tags: ["React", "Node.js", "MongoDB", "Stripe", "Redis"],
-    liveUrl: "https://example.com",
-    githubUrl: "https://github.com/yourusername/ecommerce",
+      "FlameUP is a lightweight client-side web app that fetches and displays trending, popular, upcoming, and top-rated movies and TV shows from TMDb, with clickable posters that reveal backdrops and summaries.",
+    tags: ["html", "css", "javascript"],
+    liveUrl: "https://flameup.netlify.app/",
+    githubUrl: "https://github.com/kongnyuroger/FlameUP",
   },
   {
     id: 2,
-    title: "AI Task Manager",
+    title: "Rebase — React Landing Site",
     description:
-      "Developed an intelligent task management app that uses NLP to auto-categorize and prioritize tasks. Reduced average user task-sorting time by 60% through smart recommendations.",
-    tags: ["Next.js", "Python", "OpenAI", "PostgreSQL", "Tailwind"],
-    liveUrl: "https://example.com",
-    githubUrl: "https://github.com/yourusername/ai-taskmanager",
+      "A responsive React marketing site for the Rebase program. Built with Create React App, the site showcases program sections and a Log In page. A live demo is available.",
+    tags: ["react", "css", "javascript"],
+    liveUrl: "https://rebase4.netlify.app/",
+    githubUrl: "https://github.com/kongnyuroger/Rebase",
   },
   {
     id: 3,
-    title: "Real-Time Chat App",
+    title: "Realtime Polling",
     description:
-      "Created a high-performance messaging platform supporting group chats, file sharing, and end-to-end encryption. Handles 50k+ messages per minute with minimal latency.",
-    tags: ["React", "Socket.io", "Express", "AWS", "TypeScript"],
-    liveUrl: "https://example.com",
-    githubUrl: "https://github.com/yourusername/chatapp",
-  },
-  {
-    id: 4,
-    title: "DevOps Dashboard",
-    description:
-      "Engineered a comprehensive monitoring dashboard that aggregates metrics from multiple cloud providers. Reduced incident response time by 40% with real-time alerting.",
-    tags: ["Vue.js", "Go", "Docker", "Grafana", "Kubernetes"],
-    liveUrl: "https://example.com",
-    githubUrl: "https://github.com/yourusername/devops-dash",
-  },
-  {
-    id: 5,
-    title: "Fitness Tracker API",
-    description:
-      "Designed a RESTful API powering a fitness tracking ecosystem. Implemented complex workout analytics and nutrition tracking with ML-based calorie estimation.",
-    tags: ["Node.js", "GraphQL", "PostgreSQL", "Docker", "Jest"],
-    liveUrl: "https://example.com",
-    githubUrl: "https://github.com/yourusername/fitness-api",
-  },
-  {
-    id: 6,
-    title: "Portfolio Generator",
-    description:
-      "Built a drag-and-drop portfolio builder that generates production-ready static sites. Features custom themes, SEO optimization, and one-click deployment to Vercel.",
-    tags: ["React", "Tailwind", "Firebase", "Vercel", "MDX"],
-    liveUrl: "https://example.com",
-    githubUrl: "https://github.com/yourusername/portfolio-gen",
+      "PollPulse is a Vite + React frontend for real-time polling and interactive sessions. It lets hosts register, create sessions and polls, publish/close polls, and view live results; participants can join sessions via code or QR, receive published polls over Socket.IO, and submit responses in real time. The app expects a backend API at VITE_API_URL and uses Socket.IO for live updates.",
+    tags: ["React", "Socket.io", "Express",],
+    liveUrl: "https://pollpulse5.netlify.app/",
+    githubUrl: "https://github.com/kongnyuroger/pollStream5_frontend",
   },
 ];

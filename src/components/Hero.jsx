@@ -26,7 +26,7 @@ export default function Hero() {
           transition={{ duration: 0.7, delay: 0.15 }}
           className="text-5xl sm:text-7xl md:text-8xl font-black tracking-tighter mb-8 text-primary"
         >
-          Your Name<span className="text-muted">.</span>
+          Kongnyu Roger<span className="text-muted">.</span>
         </motion.h1>
 
         {/* Sub-headline */}
